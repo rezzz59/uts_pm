@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet Teal & Navy dengan latar terang (kontras aksesibel) -->
+    <color name="kc_primary">#0F766E</color>
+    <color name="kc_primary_dark">#115E59</color>
+    <color name="kc_on_primary">#FFFFFF</color>
+    <color name="kc_primary_container">#CCFBF1</color>
+    <color name="kc_on_primary_container">#042F2E</color>
+
+    <color name="kc_secondary">#1E3A5F</color>
+    <color name="kc_on_secondary">#FFFFFF</color>
+    <color name="kc_secondary_container">#DBEAFE</color>
+    <color name="kc_on_secondary_container">#0F172A</color>
+
+    <color name="kc_background">#F8FAFC</color>
+    <color name="kc_surface">#FFFFFF</color>
+    <color name="kc_surface_variant">#F1F5F9</color>
+    <color name="kc_on_surface">#0F172A</color>
+    <color name="kc_on_surface_variant">#475569</color>
+    <color name="kc_outline">#CBD5E1</color>
+
+    <color name="kc_error">#B91C1C</color>
+    <color name="kc_on_error">#FFFFFF</color>
+    <color name="kc_error_container">#FEE2E2</color>
+
+    <color name="kc_success">#15803D</color>
+    <color name="kc_success_container">#DCFCE7</color>
+</resources>

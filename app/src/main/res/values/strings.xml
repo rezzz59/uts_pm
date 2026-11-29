@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KampusCare</string>
+    <string name="app_tagline">Catat dan kelola temuan fasilitas kampus langsung di perangkat Anda agar mudah ditindaklanjuti.</string>
+
+    <!-- Identitas Pengembang -->
+    <string name="dev_name">Ahmad Rifa\'i</string>
+    <string name="dev_nim">240104040053</string>
+    <string name="dev_class">TI24A</string>
+
+    <!-- Navigasi -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_daftar">Daftar</string>
+    <string name="nav_pengaturan">Pengaturan</string>
+
+    <!-- Beranda -->
+    <string name="beranda_welcome">Pantau Fasilitas Kampus</string>
+    <string name="beranda_total_label">Total Catatan Tersimpan</string>
+    <string name="beranda_count_format">%d catatan</string>
+    <string name="beranda_add_button">Tambah Catatan</string>
+    <string name="beranda_view_list_button">Lihat Daftar Catatan</string>
+    <string name="beranda_info_storage">Semua catatan disimpan secara lokal menggunakan database SQLite (Room) dan tetap tersedia meski aplikasi ditutup.</string>
+
+    <!-- Daftar Catatan -->
+    <string name="daftar_title">Daftar Catatan</string>
+    <string name="daftar_empty_title">Belum ada catatan</string>
+    <string name="daftar_empty_subtitle">Catat temuan seperti lampu padam, kursi rusak, atau masalah jaringan di kampus.</string>
+    <string name="daftar_sort_indicator_latest">Urutan: Terbaru</string>
+    <string name="daftar_sort_indicator_oldest">Urutan: Terlama</string>
+    <string name="cd_add_note">Tambah catatan baru</string>
+
+    <!-- Rincian Catatan -->
+    <string name="rincian_title">Rincian Catatan</string>
+    <string name="rincian_saved_badge">Tersimpan di perangkat</string>
+    <string name="rincian_label_category">Kategori</string>
+    <string name="rincian_label_location">Lokasi</string>
+    <string name="rincian_label_created">Waktu Dibuat</string>
+    <string name="rincian_label_id">ID Catatan</string>
+    <string name="rincian_label_description">Deskripsi</string>
+    <string name="rincian_btn_edit">Ubah</string>
+    <string name="rincian_btn_delete">Hapus</string>
+    <string name="rincian_not_found_title">Catatan tidak ditemukan</string>
+    <string name="rincian_not_found_desc">Data catatan mungkin sudah dihapus atau ID tidak valid.</string>
+    <string name="rincian_back_to_list">Kembali ke Daftar</string>
+
+    <!-- Dialog Hapus -->
+    <string name="delete_dialog_title">Hapus Catatan?</string>
+    <string name="delete_dialog_message">Catatan \"%1$s\" akan dihapus secara permanen dari perangkat.</string>
+    <string name="delete_dialog_confirm">Hapus</string>
+    <string name="delete_dialog_cancel">Batal</string>
+
+    <!-- Formulir Tambah/Ubah -->
+    <string name="form_title_add">Tambah Catatan</string>
+    <string name="form_title_edit">Ubah Catatan</string>
+    <string name="form_label_judul">Judul Temuan *</string>
+    <string name="form_helper_judul">Wajib, 5–100 karakter</string>
+    <string name="form_label_kategori">Kategori *</string>
+    <string name="form_hint_kategori">Pilih kategori…</string>
+    <string name="form_label_lokasi">Lokasi *</string>
+    <string name="form_helper_lokasi">Wajib, 3–80 karakter (mis. Gedung B R.203)</string>
+    <string name="form_label_deskripsi">Deskripsi Masalah *</string>
+    <string name="form_helper_deskripsi">Wajib, 20–500 karakter</string>
+    <string name="form_btn_save">Simpan ke Perangkat</string>
+    <string name="form_btn_saving">Menyimpan…</string>
+    <string name="form_not_found_message">Catatan yang akan diubah tidak ditemukan di database.</string>
+
+    <!-- Kategori -->
+    <string name="cat_placeholder">Pilih kategori…</string>
+    <string name="cat_penerangan">Penerangan</string>
+    <string name="cat_kebersihan">Kebersihan</string>
+    <string name="cat_perabot">Perabot</string>
+    <string name="cat_jaringan">Jaringan</string>
+    <string name="cat_lainnya">Lainnya</string>
+
+    <!-- Pengaturan -->
+    <string name="pengaturan_title">Pengaturan</string>
+    <string name="pengaturan_sort_title">Urutan Daftar Catatan</string>
+    <string name="pengaturan_sort_desc">Pilihan urutan disimpan otomatis di SharedPreferences dan tetap berlaku saat aplikasi dibuka ulang.</string>
+    <string name="pengaturan_sort_latest">Terbaru (waktu dibuat terbaru di atas)</string>
+    <string name="pengaturan_sort_oldest">Terlama (waktu dibuat terlama di atas)</string>
+    <string name="pengaturan_dev_title">Identitas Pengembang</string>
+    <string name="pengaturan_dev_name_label">Nama</string>
+    <string name="pengaturan_dev_nim_label">NIM</string>
+    <string name="pengaturan_dev_class_label">Kelas</string>
+    <string name="pengaturan_test_title">Pengujian Terkontrol</string>
+    <string name="pengaturan_test_u15_btn">Uji ID Tidak Ditemukan (U15)</string>
+
+    <!-- Umpan Balik -->
+    <string name="msg_note_created">Catatan berhasil disimpan ke perangkat</string>
+    <string name="msg_note_updated">Catatan berhasil diperbarui</string>
+    <string name="msg_note_deleted">Catatan berhasil dihapus</string>
+    <string name="msg_sort_updated">Urutan daftar diperbarui</string>
+    <string name="msg_validation_failed">Periksa kembali kolom yang masih belum valid</string>
+</resources>
